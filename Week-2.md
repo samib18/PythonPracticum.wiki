@@ -1,3 +1,3 @@
 [[images/colors.png]]
 
-[[images/mycreation.png]]
+[[images/everyotheraverage.png]] [[images/skip.png]] [[images/mycreation.png]] 
