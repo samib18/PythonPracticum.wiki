@@ -1,4 +1,5 @@
 **Week 2: Into the PPM format!**
+
 [[images/colors.png]] [[images/everyotheraverage.png]] [[images/skip.png]] [[images/mycreation.png]]
 
 The first picture is the original PPM picture. The next picture is the PPM picture that the averages were taken from every pair of pixels. The next picture is the PPM picture that skips every other pixel. The last picture is the picture that I created on my own by averaging each pixels RGB values.
