@@ -1,1 +1,1 @@
-[[images/colors.ppm]]
+[[images/everyotheraverage.ppm]]
